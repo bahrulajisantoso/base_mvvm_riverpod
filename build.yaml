@@ -1,0 +1,10 @@
+targets:
+  $default:
+    builders:
+      riverpod_generator:
+        generate_for:
+          - lib/data/services/**
+          - lib/data/repositories/**
+          - lib/domain/use_cases/**
+          - lib/routing/**
+          - lib/ui/**/view_models/**
